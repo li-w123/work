@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="信息安全专业教学与科研主页——聚焦密码学、网络与系统安全、隐私保护，分享课程、科研成果与学术合作机会。">
+  <meta name="theme-color" content="#050b16">
+  <title>信息安全专业 · 教学与科研主页</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050b16'/%3E%3Cpath d='M32 10l18 7v14c0 12-8 20-18 23C22 51 14 43 14 31V17l18-7z' fill='none' stroke='%2338e1ff' stroke-width='4'/%3E%3Cpath d='M24 32l6 6 12-13' fill='none' stroke='%2300ffa3' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到主要内容</a>
+
+  <!-- 顶部导航 -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#hero" aria-label="返回首页">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2l8 3.2v6.1c0 5.2-3.4 9-8 10.7-4.6-1.7-8-5.5-8-10.7V5.2L12 2z"/>
+          <path d="M8.5 12l2.4 2.4 4.8-5"/>
+        </svg>
+        <span>信息安全<span class="brand-dot">.</span>教学科研</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about">关于我</a>
+        <a href="#courses">主讲课程</a>
+        <a href="#stats">研究成果</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+      <span class="nav-status" aria-label="站点状态正常"><i></i>SECURE</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 区块一：首屏 Hero（动态背景） -->
+    <section id="hero" class="hero" data-hero-style="particles">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-scanlines" aria-hidden="true"></div>
+      <canvas id="heroShapes" class="hero-shapes" aria-hidden="true"></canvas>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content reveal show">
+        <p class="hero-eyebrow">网络空间安全学院 · 信息安全专业</p>
+        <h1 class="hero-name">阿列克谢·斯米尔诺夫</h1>
+        <p class="hero-role">教授 / 博士生导师 · 信息安全专业负责人</p>
+        <p class="hero-tagline">专注密码学、网络与系统安全、数据隐私保护，<br class="desktop-only">十二年信息安全教学与科研实践。</p>
+
+        <p class="hero-terminal" aria-hidden="true">
+          <span class="prompt">visitor@sec-lab:~$</span>
+          <span id="typeText"></span><span class="cursor">_</span>
+        </p>
+
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">了解研究方向</a>
+          <a href="#contact" class="btn btn-ghost">联系我</a>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="向下滚动">
+        <span class="scroll-mouse"></span>
+        <span class="scroll-text">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- 区块二：关于我 -->
+    <section id="about" class="section about">
+      <div class="container reveal">
+        <p class="section-eyebrow">// 关于我</p>
+        <h2 class="section-title">深耕信息安全教学与科研</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              我任职于网络空间安全学院信息安全专业，长期从事信息安全方向的教学、课程建设与科研工作。
+              教学中注重把密码学基础、系统安全实践与前沿研究结合起来，帮助学生建立攻防兼备的安全思维。
+            </p>
+            <p>
+              研究方向聚焦公钥密码、网络安全协议、恶意代码分析与隐私保护，关注人工智能与数据安全的交叉领域，
+              致力于把研究成果转化为可落地的防护方案。
+            </p>
+            <div class="about-tags" aria-label="关键词">
+              <span>密码学</span><span>网络安全</span><span>系统安全</span><span>隐私保护</span>
+            </div>
+          </div>
+          <ul class="about-list">
+            <li><span>所在单位</span>网络空间安全学院</li>
+            <li><span>所属专业</span>信息安全专业</li>
+            <li><span>研究方向</span>密码学、网络与系统安全、隐私保护</li>
+            <li><span>教学年限</span>12 年一线教学经验</li>
+            <li class="about-decor" aria-hidden="true">
+              <svg viewBox="0 0 120 60"><polyline points="0,44 18,44 26,26 36,52 46,18 56,38 66,24 78,42 90,16 100,34 120,34"/></svg>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 区块三：主讲课程 -->
+    <section id="courses" class="section courses">
+      <div class="container reveal">
+        <p class="section-eyebrow">// 主讲课程</p>
+        <h2 class="section-title">信息安全核心课程体系</h2>
+        <div class="course-grid">
+          <article class="course-card">
+            <div class="course-photo">
+              <img src="images/course-01-crypto.png" alt="密码学概念图：发光的数据结构与加密符号">
+              <span class="course-photo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8m-3 3 3 3M17 8l2.5 2.5"/></svg>
+              </span>
+            </div>
+            <div class="course-index">01 / CRYPTOGRAPHY</div>
+            <h3>密码学基础</h3>
+            <p>系统讲解对称加密、公钥密码、哈希函数、数字签名与密钥管理，结合协议实例训练安全体制的分析与设计能力。</p>
+            <ul class="course-tags">
+              <li>对称密码</li><li>公钥体制</li><li>协议分析</li>
+            </ul>
+          </article>
+
+          <article class="course-card">
+            <div class="course-photo">
+              <img src="images/course-02-network.png" alt="网络与系统安全概念图：机房中的发光光缆与网络节点">
+              <span class="course-photo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M7 11l10-4M7 13l10 4"/></svg>
+              </span>
+            </div>
+            <div class="course-index">02 / NETWORK SEC</div>
+            <h3>网络与系统安全</h3>
+            <p>覆盖网络协议安全、防火墙与入侵检测、漏洞分析、操作系统安全机制等核心内容，强调防御体系与工程实践。</p>
+            <ul class="course-tags">
+              <li>协议安全</li><li>漏洞分析</li><li>防御加固</li>
+            </ul>
+          </article>
+
+          <article class="course-card">
+            <div class="course-photo">
+              <img src="images/course-03-pentest.png" alt="渗透测试概念图：暗色工作台与终端光效、目标准星">
+              <span class="course-photo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+              </span>
+            </div>
+            <div class="course-index">03 / PENTEST</div>
+            <h3>渗透测试与攻防实践</h3>
+            <p>介绍信息收集、漏洞利用、权限维持与防护加固方法，在合规靶场中训练漏洞挖掘与应急处置的实战能力。</p>
+            <ul class="course-tags">
+              <li>渗透测试</li><li>安全运维</li><li>靶场实战</li>
+            </ul>
+          </article>
+
+          <article class="course-card">
+            <div class="course-photo">
+              <img src="images/course-04-ai.png" alt="人工智能安全概念图：神经网络节点与电路光路">
+              <span class="course-photo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v5M14 2v5M10 17v5M14 17v5M2 10h5M2 14h5M17 10h5M17 14h5"/></svg>
+              </span>
+            </div>
+            <div class="course-index">04 / AI SECURITY</div>
+            <h3>人工智能安全</h3>
+            <p>讲授对抗样本、模型鲁棒性、数据隐私与合规治理，探讨智能系统在真实场景下的安全风险与防护思路。</p>
+            <ul class="course-tags">
+              <li>对抗攻击</li><li>模型安全</li><li>隐私保护</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 区块四：研究成果 / 数据统计 -->
+    <section id="stats" class="section stats">
+      <div class="stats-bg" aria-hidden="true"></div>
+      <div class="container reveal">
+        <p class="section-eyebrow">// 研究成果</p>
+        <h2 class="section-title">十二年教学与科研积累</h2>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number" data-target="12">0</div>
+            <div class="stat-label">从教年限（年）</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="800" data-suffix="+">0</div>
+            <div class="stat-label">累计培养学生（人）</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="30" data-suffix="+">0</div>
+            <div class="stat-label">发表学术论文（篇）</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="6">0</div>
+            <div class="stat-label">主持科研项目（项）</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 区块五：联系方式 -->
+    <section id="contact" class="section contact">
+      <div class="container reveal">
+        <p class="section-eyebrow">// 联系方式</p>
+        <h2 class="section-title">欢迎课程交流与学术合作</h2>
+        <p class="contact-lead">如有课程咨询、教学资料交流或科研合作意向，欢迎通过邮件与我联系。</p>
+        <a class="contact-email" href="mailto:smirnov@example.edu">smirnov@example.edu</a>
+        <p class="contact-unit">网络空间安全学院 · 信息安全专业</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 阿列克谢·斯米尔诺夫 · 信息安全专业教学与科研主页</p>
+    <p class="footer-sub">BUILT FOR A SAFER CYBERSPACE</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
